@@ -1,0 +1,7 @@
+.DS_Store
+Icon?
+__pycache__/
+*.pyc
+# transistor models: download separately, see simulation/README.md
+*.lib
+*.pm

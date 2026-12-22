@@ -53,6 +53,8 @@ python figures/make_figures.py      # redraw every figure from the saved results
 ```
 To rerun the simulations you also need ngspice and the PTM 45 nm models: see [simulation/README.md](simulation/README.md).
 
+Figure regeneration can use the saved results without ngspice or the model cards. For a fresh simulation, follow the model setup in the simulation README; the PTM cards are intentionally not redistributed. Use `simulation/results/results.json` and the saved curve files as the comparison baseline, not as measured fabrication data.
+
 | Folder | Contents |
 |---|---|
 | [`model`](model) | ferroelectric model and the matching number |

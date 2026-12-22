@@ -65,4 +65,6 @@ A. Chouksey, D. Joshi, A. Beohar, D. Jain, A. Rawat and K. Khare, "Stability-Awa
 
 Code in this repo: Aarav Chouksey and Divyarth Jain.
 
+This copy preserves the history of the [original collaborative project](https://github.com/divyarthjain/nc-cmos-stability) and the original paper and code credits.
+
 **Transistor models:** W. Zhao and Y. Cao, "New generation of predictive technology model for sub-45 nm early design exploration," *IEEE Trans. Electron Devices*, vol. 53, no. 11, 2006.

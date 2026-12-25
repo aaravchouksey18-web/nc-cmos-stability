@@ -1,7 +1,9 @@
 <h1 align="center">Stability-aware NC-CMOS logic</h1>
 <p align="center">When does a negative-capacitance gate stay logic, and when does it turn into memory?</p>
 
-<p align="center"><img src="figures/hysteresis.gif" alt="As the matching number passes 1, the inverter's rising and falling curves separate, and past 1.87 the output sticks low" width="860"></p>
+![Simulated hysteresis window versus effective matching ratio, annotated at onset and the first stuck output.](figures/stability-atlas.svg)
+
+*Each plotted sample comes from the [saved E2 sweep](simulation/results/results.json). The line stops at the last functioning inverter; a stuck output is not a zero-width hysteresis window.*
 
 A thin ferroelectric layer in front of a transistor gate can act as a **negative capacitor** and boost the gate voltage. Size it wrong and the inverter's output starts to depend on its history: the rising and falling curves split, and logic becomes memory.
 
@@ -19,6 +21,9 @@ where $C_{\mathrm{MOS}}(Q)$ is the gate capacitance at charge $Q$, and $a_1$, $a
 ## What we found
 
 ### 1. The gate breaks where the rule says
+
+<p align="center"><img src="figures/hysteresis.gif" alt="As the matching number passes 1, the inverter's rising and falling curves separate, and past 1.87 the output sticks low" width="860"></p>
+
 <img src="figures/onset.png" alt="Hysteresis window against the matching number" width="720">
 
 Hysteresis starts at 1.00 to 1.02. Past 1.87 the output sticks.

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+<title id="title">When logic starts to remember</title><desc id="desc">A saved ngspice sweep: hysteresis widens above an effective matching ratio near one. Stuck outputs cannot be assigned a finite switching window.</desc>
+<rect x="0" y="0" width="960" height="430" fill="#F5F0E5" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="9" height="430" fill="#A44F32" stroke="none" stroke-width="1"/>
+<text x="30" y="32" fill="#A44F32" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="14" text-anchor="start">NC-CMOS  /  DEVICE STABILITY</text>
+<line x1="30" y1="44" x2="930" y2="44" stroke="#302B26" stroke-width="1"/>
+<text x="30" y="93" fill="#302B26" font-family="Georgia, Times New Roman, serif" font-weight="400" font-size="39" text-anchor="start">When logic starts to remember</text>
+<text x="32" y="123" fill="#302B26" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="17" text-anchor="start">A modeled ferroelectric can boost gate voltage, but too much boost makes switching depend on its history.</text>
+<line x1="31" y1="140" x2="929" y2="140" stroke="#C7BCAB" stroke-width="1"/>
+<line x1="31" y1="384" x2="929" y2="384" stroke="#C7BCAB" stroke-width="1"/>
+<text x="58" y="166" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="start">HYSTERESIS WINDOW  /  mV</text>
+<line x1="80" y1="328.0" x2="519" y2="328.0" stroke="#C7BCAB" stroke-width="1"/>
+<text x="71" y="333.0" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="end">0</text>
+<line x1="80" y1="283.6" x2="519" y2="283.6" stroke="#C7BCAB" stroke-width="1"/>
+<text x="71" y="288.6" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="end">30</text>
+<line x1="80" y1="239.2" x2="519" y2="239.2" stroke="#C7BCAB" stroke-width="1"/>
+<text x="71" y="244.2" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="end">60</text>
+<line x1="80" y1="194.8" x2="519" y2="194.8" stroke="#C7BCAB" stroke-width="1"/>
+<text x="71" y="199.8" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="end">90</text>
+<line x1="84.0" y1="328" x2="84.0" y2="334" stroke="#302B26" stroke-width="1"/>
+<text x="84.0" y="350" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="middle">0.3</text>
+<line x1="254.79999999999998" y1="328" x2="254.79999999999998" y2="334" stroke="#302B26" stroke-width="1"/>
+<text x="254.79999999999998" y="350" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="middle">1.0</text>
+<line x1="376.8" y1="328" x2="376.8" y2="334" stroke="#302B26" stroke-width="1"/>
+<text x="376.8" y="350" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="middle">1.5</text>
+<line x1="498.8" y1="328" x2="498.8" y2="334" stroke="#302B26" stroke-width="1"/>
+<text x="498.8" y="350" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="middle">2.0</text>
+<text x="292" y="372" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="middle">Effective matching ratio</text>
+<line x1="254.79999999999998" y1="180" x2="254.79999999999998" y2="328" stroke="#747C48" stroke-width="1.7" stroke-dasharray="5 4"/>
+<polyline points="83.85,327.97 95.99,327.97 108.12,327.97 120.23,327.97 132.32,327.96 144.39,327.96 156.44,327.96 168.47,327.95 180.47,327.95 192.44,327.94 204.37,327.92 216.28,327.91 228.15,327.87 239.98,327.80 251.78,327.51 263.53,325.11 275.24,320.72 286.91,315.04 298.53,308.44 310.10,301.25 321.62,293.69 333.09,285.88 344.51,277.89 355.86,269.76 367.17,261.51 378.41,253.17 389.59,244.74 400.70,236.24 411.76,227.68 422.74,219.05 433.66,210.37 444.51,201.64 455.28,192.86" fill="none" stroke="#A44F32" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="83.85" cy="327.97" r="2.4" fill="#A44F32"/>
+<circle cx="108.12" cy="327.97" r="2.4" fill="#A44F32"/>
+<circle cx="132.32" cy="327.96" r="2.4" fill="#A44F32"/>
+<circle cx="156.44" cy="327.96" r="2.4" fill="#A44F32"/>
+<circle cx="180.47" cy="327.95" r="2.4" fill="#A44F32"/>
+<circle cx="204.37" cy="327.92" r="2.4" fill="#A44F32"/>
+<circle cx="228.15" cy="327.87" r="2.4" fill="#A44F32"/>
+<circle cx="251.78" cy="327.51" r="2.4" fill="#A44F32"/>
+<circle cx="275.24" cy="320.72" r="2.4" fill="#A44F32"/>
+<circle cx="298.53" cy="308.44" r="2.4" fill="#A44F32"/>
+<circle cx="321.62" cy="293.69" r="2.4" fill="#A44F32"/>
+<circle cx="344.51" cy="277.89" r="2.4" fill="#A44F32"/>
+<circle cx="367.17" cy="261.51" r="2.4" fill="#A44F32"/>
+<circle cx="389.59" cy="244.74" r="2.4" fill="#A44F32"/>
+<circle cx="411.76" cy="227.68" r="2.4" fill="#A44F32"/>
+<circle cx="433.66" cy="210.37" r="2.4" fill="#A44F32"/>
+<circle cx="455.28" cy="192.86" r="2.4" fill="#A44F32"/>
+<line x1="465.9867282507065" y1="182" x2="465.9867282507065" y2="328" stroke="#302B26" stroke-width="1.6" stroke-dasharray="2 5"/>
+<line x1="548" y1="159" x2="548" y2="360" stroke="#C7BCAB" stroke-width="1"/>
+<text x="571" y="177" fill="#A44F32" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="start">READ THE TRANSITION</text>
+<text x="571" y="212" fill="#302B26" font-family="Georgia, Times New Roman, serif" font-weight="400" font-size="25" text-anchor="start">Near 1.0</text>
+<text x="571" y="239" fill="#302B26" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="16" text-anchor="start">Rising and falling thresholds separate.</text>
+<text x="571" y="279" fill="#302B26" font-family="Georgia, Times New Roman, serif" font-weight="400" font-size="25" text-anchor="start">At ≈1.87</text>
+<text x="571" y="305" fill="#302B26" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="16" text-anchor="start">First stuck output in the saved sweep.</text>
+<text x="571" y="330" fill="#302B26" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="16" text-anchor="start">No finite window is plotted for it.</text>
+<text x="31" y="411" fill="#302B26" font-family="Menlo, Consolas, monospace" font-weight="500" font-size="13" text-anchor="start">NGSPICE SWEEP   /   Single-domain model; not measured device data</text>
+</svg>
